@@ -3,7 +3,7 @@ module github.com/retr0h/kvlt
 go 1.27.3
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/caarlos0/go-version v0.2.2
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/spf13/cobra v1.10.2
