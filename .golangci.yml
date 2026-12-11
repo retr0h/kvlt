@@ -17,6 +17,12 @@ linters:
     - revive
     - staticcheck
     - unused
+  exclusions:
+    rules:
+      # age 1.4 deprecates SSH and X25519 keys as not post-quantum; kvlt is
+      # built on SSH keys, which have no post-quantum form.
+      - linters: [staticcheck]
+        text: "SA1019: .*(SSH|X25519) keys are not post-quantum"
 
 formatters:
   enable:
